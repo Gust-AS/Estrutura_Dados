@@ -1,0 +1,17 @@
+Lista de Exercícios 03: parte prática
+
+Mantenha todos os arquivos .java e .txt na mesma pasta e execute a partir dela.
+
+Os nove arquivos numeros_TAMANHO_ORGANIZACAO.txt têm 1.000, 10.000 e 100.000 números
+em ordem crescente, desordenados e em ordem decrescente.
+
+PrincipalTabela: executa a melhor versão de cada algoritmo nos nove arquivos (questão 7 e tabela).
+PrincipalBubble, PrincipalInsertion e PrincipalSelection: versões do Código 8 (questão 4).
+PrincipalBinaria, PrincipalMerge, PrincipalQuick, PrincipalHeap e PrincipalBucket: versões do Código 9.
+Nesses programas, a variável tamanho escolhe os arquivos usados (1000, 10000 ou 100000).
+
+Pelo terminal:
+    javac *.java
+    java PrincipalTabela
+
+O PrincipalTabela leva cerca de dois minutos, quase todo o tempo no Bubble Sort com 100.000 números.
